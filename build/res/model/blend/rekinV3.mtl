@@ -1,0 +1,42 @@
+# Blender 4.4.3 MTL File: 'Untitled.blend'
+# www.blender.org
+
+newmtl MATERIAL_DEFAULTMAT
+Ns 492.749329
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 1.000000 1.000000 1.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd /Users/michal/Downloads/uploads-files-5036824-Shark_obj/Shark_1/MATERIAL_DEFAULTMAT_base_color.png
+
+newmtl MATERIAL_DEFAULTMATERIAL
+Ns 549.341919
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 1.000000 1.000000 1.000000
+Ke 1.000000 1.000000 1.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl MATERIAL_DEFAULTMATERIAL_2
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 1.000000 1.000000 1.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd /Users/michal/Downloads/uploads-files-5036824-Shark_obj/Shark_1/MATERIAL_DEFAULTMATERIAL 2_base_color.png
+map_Ns /Users/michal/Downloads/uploads-files-5036824-Shark_obj/Shark_1/MATERIAL_DEFAULTMATERIAL 2_roughness.png
+
+newmtl MATERIAL_PM3D_SPHERE3D1_3
+Ns 492.749329
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 1.000000 1.000000 1.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd /Users/michal/Downloads/uploads-files-5036824-Shark_obj/Shark_1/MATERIAL_PM3D_SPHERE3D1_3_base_color.png
